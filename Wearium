@@ -1,0 +1,13 @@
+-- Загрузка ОРИОН библиотеки (Работает на телефонах)
+local OrionLib = loadstring(game:HttpGet(('https://githubusercontent.com')))()
+
+-- Создание окна
+local Window = OrionLib:MakeWindow({Name = "Aqwerium Menu", ...})
+
+-- Добавление функций
+Tab:AddButton({
+    Name = "Увеличить скорость",
+    Callback = function() ... end    
+})
+
+OrionLib:Init() -- Инициализация
